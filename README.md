@@ -33,7 +33,7 @@
 ---
 ### Uncertainty
 - Franchi, Gianni, et al. (2024)
-  Make me a bnn: A simple strategy for estimating bayesian uncertainty from pre-trained models
+  Make me a bnn: A simple strategy for estimating bayesian uncertainty from pre-trained models  
   → 通常の決定論的DNNを事後的にBNNへ変換する手法．正規化層をBNLに変換することで計算量の少ない高性能な不確実性評価を実現する．
 
 ---
